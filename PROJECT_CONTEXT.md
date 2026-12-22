@@ -296,18 +296,20 @@ modify, and build similar projects independently.
 - [x] Configure Tailwind CSS
 - [x] Configure ESLint
 - [x] Create PROJECT_CONTEXT.md
-- [ ] Verify local development server
-- [ ] Customize AGENTS.md
-- [ ] Create GitHub repository
-- [ ] Push initial project to GitHub
+- [x] Verify local development server with `npm run dev`
+- [x] Customize AGENTS.md
+- [x] Create and connect GitHub repository
+- [x] Push initial project to GitHub
 
 ### Phase 2 — Design Foundation
 
 - [ ] Finalize visual direction
 - [ ] Select typography
-- [ ] Establish color palette
+- [x] Choose a starting color palette
+- [ ] Apply the starting palette and remove the automatic dark mode override
 - [ ] Establish spacing and layout system
-- [ ] Remove default Next.js content
+- [x] Replace the default Next.js homepage with a basic Home component
+- [x] Review CSS variables, Tailwind theme mappings, and automatic dark mode
 - [ ] Configure global styling
 
 ### Phase 3 — Homepage Development
@@ -357,19 +359,27 @@ Domain availability and purchase have not been confirmed.
 
 ## Current Development Status
 
-The Next.js project has been initialized successfully.
+Phase 1 is complete. Phase 2 (Design Foundation) is underway.
+The local `main` branch tracks `origin/main`.
 
-The website is still in its initial setup stage.
-No custom website components have been implemented yet.
-The default Next.js starter content is still present.
+The Home component in `src/app/page.tsx` displays “Eli Gonzalez” as
+the main heading and “Software Developer” as a paragraph.
+The final homepage layout and visual identity are still open.
 
-The immediate priorities are:
+| Color | Starting palette | Current default in `src/app/globals.css` |
+| --- | --- | --- |
+| Background | `#fafaf9` | `#ffffff` |
+| Foreground | `#171717` | `#171717` |
+| Secondary text | `#666666` | Undefined |
 
-1. Verify the local development server.
-2. Configure Codex project instructions.
-3. Establish GitHub version control.
-4. Finalize the visual direction.
-5. Begin building the website from scratch.
+The dark mode media query still overrides the background and foreground
+when the system prefers dark mode. The root layout loads Geist Sans and
+Geist Mono, while the body still specifies Arial, Helvetica, sans-serif.
+
+1. Set the global colors, expose secondary text through Tailwind, and
+   remove the dark mode override. Verify the colors in the browser.
+2. Choose and configure typography, then establish spacing and layout.
+3. Discuss the navigation and homepage design before building them.
 
 ## Future Session Instructions
 
