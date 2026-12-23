@@ -1,160 +1,333 @@
-# Eli Gonzalez — Developer Portfolio
+# Eli Gonzalez — Personal Website & Web Development Business
 
 ## Project Overview
 
-This is the personal portfolio and professional website of Eli Gonzalez,
-a software developer based in Nashville, Tennessee, currently completing
-a bachelor's degree in Computer Science at Southern New Hampshire University.
+This is the professional website and personal portfolio of
+Eli Gonzalez, a software developer based in Nashville, Tennessee.
 
-This website will serve as the foundation of a future independent
-web development business.
+I am currently completing my bachelor's degree in Computer Science
+at Southern New Hampshire University.
 
-## Long-Term Vision
+This website will serve as the foundation of my independent
+web development business while showcasing my technical abilities
+to potential clients and employers.
 
-Build a sustainable web development business that allows me to work
-independently from home, develop websites and applications for businesses,
-and maintain recurring client relationships.
+## Business Vision
 
-The website should grow alongside my career, experience, and client base.
+My long-term goal is to work independently from home as a
+software developer, building websites and applications for
+businesses while maintaining recurring client relationships.
 
-## Website Objectives
+I want to establish a reputation as a reliable local developer
+who provides personalized service, custom development, and
+ongoing website maintenance.
 
-- Establish a professional identity as a software developer.
+Initially, I will operate under my own name and develop
+my personal brand.
+
+## Business Objectives
+
+- Attract paying clients.
+- Establish professional credibility.
 - Showcase completed and ongoing projects.
-- Attract potential clients and employers.
-- Advertise custom website and application development.
-- Offer ongoing website maintenance and support.
-- Provide access to my resume, GitHub, and contact information.
-- Make adding future projects simple and scalable.
-- Demonstrate my technical and design abilities.
+- Advertise custom website development.
+- Offer recurring monthly website maintenance.
+- Establish long-term client relationships.
+- Demonstrate my software development abilities.
+- Provide a straightforward way to contact me.
+
+## Brand Identity
+
+- Name: Eli Gonzalez
+- Logo: Custom EG monogram
+- Professional title: Web Designer & Developer
+- Location: Nashville, Tennessee
+- Potential domain: eligonzalez.dev
+- Potential email: hello@eligonzalez.dev
+
+Domain availability and purchase have not been confirmed.
 
 ## Technology Stack
 
-- Next.js (App Router)
-- React
-- TypeScript
-- Tailwind CSS
-- ESLint
-- Git and GitHub
-- Vercel (planned deployment)
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Git
+- GitHub
+- VS Code
+- Live Server
 
-## Project Configuration
+This project intentionally uses traditional web technologies.
 
-- TypeScript enabled
-- ESLint enabled
-- React Compiler disabled
-- Tailwind CSS enabled
-- src directory enabled
-- Cache Components disabled
-- Default import alias (@/\*)
-- AGENTS.md enabled
+We previously explored Next.js, React, TypeScript, and Tailwind
+CSS but decided to restart using HTML, CSS, and JavaScript.
 
-## Development Environment
+The previous Next.js project was backed up on GitHub under
+the nextjs-backup branch.
 
-- Windows 11
-- Visual Studio Code
-- Codex
-- Node.js
-- npm
-- Google Chrome
+## Project Structure
 
-## Design Direction
+eli-gonzalez/
+index.html
+css/
+styles.css
+js/
+script.js
+images/
+AGENTS.md
+PROJECT_CONTEXT.md
+README.md
 
-The website should feel intentionally designed, modern, professional,
-minimalist, and sophisticated.
+## Approved Design Direction
 
-Avoid generic AI-generated website aesthetics.
+The selected design is a modern, minimalist web development
+studio aesthetic with bold typography, structured layouts,
+intentional whitespace, and forest green accents.
 
-Design preferences:
+The website should feel professionally designed, sophisticated,
+personal, and approachable.
 
-- Clean and modern typography
-- Intentional whitespace
-- Neutral color palette
+An approved visual mockup has been generated and should be
+used as the primary visual reference when provided.
+
+## Color Palette
+
+Primary background: #FAFCFA
+Primary text: #111111
+Secondary text: #666666
+Forest green accent: #15553C
+White: #FFFFFF
+
+Use CSS custom properties to manage these colors globally.
+
+Forest green should be used intentionally for:
+
+- EG logo
+- Headline punctuation
+- Primary action buttons
+- Interactive elements
+- Selected navigation states
+- Subtle design accents
+
+## Typography
+
+Primary font: Geist Sans
+
+Typography should include:
+
+- Large, bold headlines
+- Tight headline letter spacing
+- Clean, readable body text
+- Consistent font weights
+- Responsive font sizing
 - Strong visual hierarchy
-- Subtle animations and transitions
-- Authentic project screenshots
-- Simple and intuitive navigation
-- Responsive desktop, tablet, and mobile layouts
-- Consistent spacing and alignment
-- Restrained use of accent colors
-- Personal and approachable presentation
+
+## Design Principles
+
+- Minimalist and professional
+- Clean geometric alignment
+- Generous whitespace
+- Strong typography
+- Thin horizontal dividers
+- Restrained color usage
+- Primarily square corners
+- Large project previews
+- Subtle hover effects
+- Smooth transitions
+- Responsive layouts
 
 Avoid:
 
 - Excessive gradients
-- Glowing backgrounds
-- Unnecessary animations
+- Glowing effects
+- Generic AI-generated aesthetics
+- Unnecessary decorative elements
 - Excessive rounded cards
-- Generic technology icons
 - Fake terminal interfaces
-- Overly complicated layouts
+- Floating technology icons
+- Excessive animations
 - Generic marketing language
-- Unnecessary visual clutter
 
-The final visual identity has not yet been approved.
-Discuss major design decisions before implementing them.
+## Homepage Layout
 
-## Planned Website Sections
+### 1. Navigation
 
-### Navigation
+Left side:
 
+- Forest green EG monogram
 - Eli Gonzalez wordmark
+
+Center:
+
 - Work
-- About
 - Services
-- Contact
-- GitHub
+- About
 
-### Hero Section
+Right side:
 
-- Professional introduction
-- Software developer identity
-- Nashville, Tennessee location
-- Brief description of services
-- Contact link
+- Email me with a diagonal arrow
 
-### Selected Work
+The navigation should be clean, minimal, and horizontally
+aligned on desktop.
 
-- Project previews
-- Project descriptions
-- Development status
-- Technologies used
-- Individual project pages
-- Live website links when available
-- GitHub repositories when available
+Mobile navigation will use a responsive menu.
 
-### Services
+### 2. Hero Section
 
-- Custom website development
-- Web application development
+Desktop layout uses two columns.
+
+Left side:
+
+Large, bold headline displayed across two lines:
+
+Web design &
+development.
+
+The period after development should be forest green.
+
+Right side:
+
+Introductory paragraph:
+
+"I'm Eli, a developer in Nashville. I build and maintain
+websites for small businesses."
+
+Primary call-to-action button:
+
+Start a project ↗
+
+Button styling:
+
+- Forest green background
+- White text
+- Minimal corner rounding
+- Subtle hover transition
+
+A thin horizontal divider separates the hero from the
+project showcase.
+
+### 3. Selected Work
+
+An interactive project showcase featuring one project
+at a time.
+
+Approximately 25% of the desktop layout contains
+project information.
+
+Approximately 75% contains the project preview.
+
+Left column:
+
+- Selected work heading
+- Project counter (01 / 02)
+- Project name
+- Project category
+- Project location when applicable
+- Previous and next navigation arrows
+
+Right column:
+
+- Large authentic project screenshot
+- Project preview or case study link
+
+Functionality:
+
+- Previous and next controls
+- Smooth project transitions
+- Dynamic project counter
+- Keyboard-accessible controls
+- Responsive mobile layout
+- Easily expandable project collection
+
+Use JavaScript to manage project information and switching
+between projects.
+
+### 4. Services
+
+Communicate the services available to potential clients.
+
+- Custom website design and development
 - Website redesign
-- Ongoing maintenance
-- Content updates
+- Responsive development
+- Website maintenance
+- Monthly content updates
 - Technical support
+- Custom web applications where appropriate
 
-### About
+Emphasize direct communication with a local developer
+and ongoing support after launch.
+
+Pricing has not been finalized.
+
+### 5. About
+
+Include:
 
 - Personal introduction
-- Educational background
-- Development experience
-- Professional goals
+- Nashville location
+- Computer science background
+- Professional experience
+- Development philosophy
 - Personal interests
+- Professional photograph when available
 
-### Contact
+Keep the writing authentic, approachable, and concise.
 
-- Professional email
+### 6. Contact
+
+Provide an easy way for potential clients to inquire
+about projects.
+
+Planned features:
+
+- Name
+- Email address
+- Business name
+- Project description
+- Submit button
+- Direct email alternative
+
+A form submission service or backend will be selected later.
+
+### 7. Footer
+
+- Eli Gonzalez branding
+- Email
 - GitHub
 - LinkedIn
-- Downloadable resume
+- Resume
+- Copyright
+- Back to top link
 
-## Current Projects
+## Featured Projects
 
-### BrewAtlas
+### Project 01 — Kávé Coffee House
+
+Location: Gallatin, Tennessee
+Status: Website concept
+Category: Website design and development
+
+Technologies:
+
+- HTML
+- CSS
+- JavaScript
+
+A custom coffee shop website concept designed for a local
+business in Gallatin, Tennessee.
+
+The goal is to present the website to the business owner
+and potentially establish a paying client relationship.
+
+Kávé is currently a prospective client.
+
+Do not claim an official partnership, paid engagement,
+or completed client relationship unless the status changes.
+
+### Project 02 — BrewAtlas
 
 Status: In development
-
-A coffee shop discovery application designed to help users discover
-coffee shops through an interactive map and location-based search.
+Category: Web application
 
 Technologies:
 
@@ -165,221 +338,121 @@ Technologies:
 - Mapbox GL JS
 - Google Places API
 
-Features implemented or planned:
+A coffee shop discovery application that allows users to
+explore coffee shops through an interactive map.
 
-- Interactive map
-- Coffee shop discovery
+Implemented and planned features include:
+
+- Interactive maps
 - Location-based searching
 - Coffee shop information
 - Custom map markers
 - Search area functionality
 - Drink and food filtering
 - User profiles
-- Community reviews and posts
+- Community reviews
 
-BrewAtlas is a personal software development project.
-
-### Kávé Coffee House
-
-Status: Website concept in development
-
-A custom website concept for a local coffee shop located in
-Gallatin, Tennessee.
-
-Technologies:
-
-- HTML
-- CSS
-- JavaScript
-
-The goal is to create a professional website concept, demonstrate
-it to the business owner, and potentially establish a paying
-client relationship with ongoing maintenance services.
-
-Kávé is currently a prospective client.
-
-Do not represent Kávé as an existing paying client or claim
-an official business partnership unless its status changes.
-
-## Architecture Goals
-
-Build a maintainable, reusable, and scalable project structure.
-
-Planned source structure:
-
-src/
-app/
-layout.tsx
-page.tsx
-globals.css
-work/
-[slug]/
-page.tsx
-components/
-Navbar.tsx
-Hero.tsx
-ProjectCard.tsx
-Services.tsx
-About.tsx
-Contact.tsx
-Footer.tsx
-data/
-projects.ts
-types/
-project.ts
-
-public/
-images/
-projects/
-resume/
-
-This structure is preliminary and may evolve throughout development.
-
-Project information should eventually be stored in a centralized
-data file so new projects can be added without manually rebuilding
-the website layout.
-
-Use reusable React components where appropriate.
-
-## Learning Preferences
-
-I am actively learning software development and want to become
-capable of independently building professional websites and applications.
-
-When assisting me:
-
-- Guide me through development step by step.
-- Explain what each section of code does.
-- Explain why a particular approach is being used.
-- Explain programming concepts in understandable language.
-- Have me manually type smaller sections of code.
-- Allow copying and pasting for larger sections.
-- Explain unfamiliar syntax and terminology.
-- Identify which file I should be working in.
-- Explain where code belongs within that file.
-- Wait for confirmation before advancing to another major step.
-- Encourage good development practices.
-- Help me understand and troubleshoot errors.
-- Avoid completing the entire website at once.
-
-My goal is to understand the code well enough to maintain,
-modify, and build similar projects independently.
-
-## Development Guidelines
-
-- Prioritize readable and maintainable code.
-- Follow modern development practices.
-- Use TypeScript appropriately.
-- Use semantic HTML.
-- Follow accessibility best practices.
-- Design responsive layouts.
-- Avoid unnecessary dependencies.
-- Avoid unnecessary complexity.
-- Keep components focused on their responsibilities.
-- Explain architectural decisions.
-- Preserve existing functionality.
-- Discuss significant design changes before implementation.
-- Do not modify unrelated projects or directories.
-- Do not expose API keys or sensitive information.
-- Use original designs instead of premade templates.
+BrewAtlas is an independent personal software project.
 
 ## Development Roadmap
 
-### Phase 1 — Planning and Setup
+### Phase 1 — Project Setup
 
-- [x] Establish project purpose
-- [x] Define business objectives
-- [x] Explore initial design concepts
+- [x] Establish business objectives
+- [x] Select development technologies
+- [x] Select visual design direction
+- [x] Select color palette
 - [x] Create local project directory
-- [x] Initialize Next.js
-- [x] Configure TypeScript
-- [x] Configure Tailwind CSS
-- [x] Configure ESLint
+- [x] Create initial project structure
+- [x] Configure AGENTS.md
 - [x] Create PROJECT_CONTEXT.md
-- [ ] Verify local development server
-- [ ] Customize AGENTS.md
-- [ ] Create GitHub repository
-- [ ] Push initial project to GitHub
+- [ ] Save approved design reference
+- [ ] Reconnect local project to GitHub
+- [ ] Configure Live Server
+- [ ] Verify local development environment
 
-### Phase 2 — Design Foundation
+### Phase 2 — Foundation
 
-- [ ] Finalize visual direction
-- [ ] Select typography
-- [ ] Establish color palette
-- [ ] Establish spacing and layout system
-- [ ] Remove default Next.js content
-- [ ] Configure global styling
+- [ ] Create HTML boilerplate
+- [ ] Connect CSS stylesheet
+- [ ] Connect JavaScript file
+- [ ] Import Geist Sans
+- [ ] Configure CSS variables
+- [ ] Establish global styles
+- [ ] Establish responsive layout system
 
-### Phase 3 — Homepage Development
+### Phase 3 — Homepage
 
-- [ ] Navigation
-- [ ] Hero section
-- [ ] Selected work
-- [ ] Reusable project components
-- [ ] Services
-- [ ] About
-- [ ] Contact
-- [ ] Footer
+- [ ] Create EG logo
+- [ ] Build navigation
+- [ ] Build hero section
+- [ ] Create project showcase
+- [ ] Implement project switching
+- [ ] Build services section
+- [ ] Build about section
+- [ ] Build contact section
+- [ ] Build footer
 
-### Phase 4 — Project Pages
+### Phase 4 — Refinement
 
-- [ ] Centralized project data
-- [ ] Dynamic project routes
-- [ ] BrewAtlas project page
-- [ ] Kávé Coffee House project page
-- [ ] Authentic project screenshots
-
-### Phase 5 — Refinement
-
-- [ ] Responsive design testing
 - [ ] Mobile navigation
-- [ ] Subtle animations
+- [ ] Responsive layout testing
+- [ ] Hover effects
+- [ ] Animations and transitions
 - [ ] Accessibility testing
-- [ ] SEO and metadata
 - [ ] Image optimization
-- [ ] Performance testing
+- [ ] SEO and metadata
+- [ ] Contact form integration
 - [ ] Cross-browser testing
+- [ ] Performance testing
 
-### Phase 6 — Deployment
+### Phase 5 — Launch
 
-- [ ] Production build testing
-- [ ] Deploy to Vercel
+- [ ] Choose hosting provider
 - [ ] Purchase custom domain
-- [ ] Configure domain
-- [ ] Establish professional email
-- [ ] Launch website
-
-## Potential Domain
-
-eligonzalez.dev
-
-Domain availability and purchase have not been confirmed.
+- [ ] Configure professional email
+- [ ] Deploy website
+- [ ] Test production website
+- [ ] Begin client outreach
 
 ## Current Development Status
 
-The Next.js project has been initialized successfully.
+The project has been restarted using HTML, CSS, and
+vanilla JavaScript.
 
-The website is still in its initial setup stage.
-No custom website components have been implemented yet.
-The default Next.js starter content is still present.
+The initial folder structure has been created.
 
-The immediate priorities are:
+The forest green visual design has been selected.
 
-1. Verify the local development server.
-2. Configure Codex project instructions.
-3. Establish GitHub version control.
-4. Finalize the visual direction.
-5. Begin building the website from scratch.
+No website code has been implemented yet.
 
-## Future Session Instructions
+The next priority is to save the approved design reference,
+establish version control, and begin building the HTML
+foundation.
 
-Read this file at the beginning of a new development session.
+## Learning Preferences
 
-Review the existing project files before recommending or making changes.
+I want to become capable of independently building and
+maintaining professional websites.
 
-Maintain awareness of previous design decisions and completed work.
+Guide me through development in manageable steps.
 
-Update this document as major milestones are completed, decisions
-are finalized, or project requirements change.
+Explain the purpose of each section of code and how
+different technologies work together.
 
-This project is independent of the BrewAtlas and Kávé repositories.
+Have me manually type smaller code sections.
+
+Allow copying and pasting for larger sections.
+
+Wait for confirmation before proceeding to major steps.
+
+Follow the instructions in AGENTS.md.
+
+## Maintaining This Document
+
+Update this document as development progresses.
+
+Keep design decisions, completed tasks, known issues,
+and future priorities accurate.
+
+Never mark incomplete features as completed.
