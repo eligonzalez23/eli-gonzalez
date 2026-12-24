@@ -1,0 +1,73 @@
+/* Fonts */
+
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* CSS Variables */
+
+:root {
+  --color-background: #fafcfa;
+  --color-text: #111111;
+  --color-text-secondary: #666666;
+  --color-accent: #15553c;
+  --color-white: #ffffff;
+
+  --container-width: 90rem;
+  --container-padding: clamp(1rem, 3vw, 2rem);
+}
+
+/* CSS Reset */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Global Styles */
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: "Geist", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Layout */
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}

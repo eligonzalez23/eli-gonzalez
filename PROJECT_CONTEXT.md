@@ -39,13 +39,31 @@ my personal brand.
 ## Brand Identity
 
 - Name: Eli Gonzalez
-- Logo: Custom EG monogram
+- Logo: Custom interconnected EG monogram
+- Brand color: Forest green (#15553C)
 - Professional title: Web Designer & Developer
 - Location: Nashville, Tennessee
 - Potential domain: eligonzalez.dev
 - Potential email: hello@eligonzalez.dev
 
 Domain availability and purchase have not been confirmed.
+
+### Approved logo and icon assets
+
+All paths below are relative to `images/logos/`.
+
+| Asset | Use |
+| --- | --- |
+| `eg.svg` | Primary navigation monogram in forest green (#15553C) |
+| `eg-white.svg` | White monogram for dark backgrounds |
+| `favicon.svg` | Primary browser tab icon |
+| `favicon.ico` | Browser tab fallback with 16, 32, and 48 px icons |
+| `favicon-180.png` | 180 × 180 px Apple touch icon |
+
+Use the finalized SVG for the monogram shape. Follow the homepage
+mockup for placement, spacing, and alignment. Render “Eli Gonzalez”
+beside the monogram as bold HTML text in Geist Sans. Keep the name
+separate from the image so its typography can adapt to screen size.
 
 ## Technology Stack
 
@@ -67,16 +85,19 @@ the nextjs-backup branch.
 
 ## Project Structure
 
+```text
 eli-gonzalez/
-index.html
-css/
-styles.css
-js/
-script.js
-images/
-AGENTS.md
-PROJECT_CONTEXT.md
-README.md
+  index.html
+  css/styles.css
+  js/script.js
+  fonts/Geist-Variable.woff2
+  images/logos/
+  design/homepage-reference.png
+  .gitignore
+  AGENTS.md
+  PROJECT_CONTEXT.md
+  README.md
+```
 
 ## Approved Design Direction
 
@@ -87,8 +108,7 @@ intentional whitespace, and forest green accents.
 The website should feel professionally designed, sophisticated,
 personal, and approachable.
 
-An approved visual mockup has been generated and should be
-used as the primary visual reference when provided.
+Use `design/homepage-reference.png` as the primary visual reference.
 
 ## Color Palette
 
@@ -113,6 +133,11 @@ Forest green should be used intentionally for:
 
 Primary font: Geist Sans
 
+The stylesheet registers the self-hosted variable font as `Geist`
+using `@font-face` with weights 100–900, normal style, and
+`font-display: swap`. The body uses `"Geist", sans-serif` at
+`1rem` with a unitless line height of `1.5`.
+
 Typography should include:
 
 - Large, bold headlines
@@ -121,6 +146,18 @@ Typography should include:
 - Consistent font weights
 - Responsive font sizing
 - Strong visual hierarchy
+
+## Responsive Layout Foundation
+
+Use the shared `.container` class to align the navigation, hero,
+and project showcase. It uses `width: 100%` and `margin-inline: auto`.
+
+- `--container-width: 90rem` caps the width at 1440px with a 16px root.
+- `--container-padding: clamp(1rem, 3vw, 2rem)` sets the padding
+  on each side. Global `border-box` sizing includes it in the width.
+
+Compare these starting values with the mockup once content is visible.
+Check alignment at desktop, tablet, and mobile widths.
 
 ## Design Principles
 
@@ -154,8 +191,8 @@ Avoid:
 
 Left side:
 
-- Forest green EG monogram
-- Eli Gonzalez wordmark
+- Forest green interconnected EG monogram (`images/logos/eg.svg`)
+- Eli Gonzalez in bold Geist Sans as adjacent HTML text
 
 Center:
 
@@ -366,24 +403,26 @@ BrewAtlas is an independent personal software project.
 - [x] Create initial project structure
 - [x] Configure AGENTS.md
 - [x] Create PROJECT_CONTEXT.md
-- [ ] Save approved design reference
-- [ ] Reconnect local project to GitHub
-- [ ] Configure Live Server
-- [ ] Verify local development environment
+- [x] Save approved design reference
+- [x] Reconnect local project to GitHub
+- [x] Configure Live Server
+- [x] Verify local development environment
 
 ### Phase 2 — Foundation
 
-- [ ] Create HTML boilerplate
-- [ ] Connect CSS stylesheet
-- [ ] Connect JavaScript file
-- [ ] Import Geist Sans
-- [ ] Configure CSS variables
-- [ ] Establish global styles
-- [ ] Establish responsive layout system
+- [x] Create HTML boilerplate
+- [x] Connect CSS stylesheet
+- [x] Connect JavaScript file
+- [x] Link browser favicons and Apple touch icon
+- [x] Self-host Geist Sans and verify rendering
+- [x] Configure CSS variables
+- [x] Establish CSS reset and global styles
+- [x] Define reusable responsive container
 
 ### Phase 3 — Homepage
 
-- [ ] Create EG logo
+- [x] Finalize EG monogram and icon assets
+- [ ] Pair the monogram with the HTML wordmark in the navigation
 - [ ] Build navigation
 - [ ] Build hero section
 - [ ] Create project showcase
@@ -417,18 +456,19 @@ BrewAtlas is an independent personal software project.
 
 ## Current Development Status
 
-The project has been restarted using HTML, CSS, and
-vanilla JavaScript.
+Phase 2 is complete. Live Server served the HTML, CSS, JavaScript,
+and browser favicons successfully. Chrome DevTools confirmed that
+Geist rendered on the temporary heading. The test content has been
+removed, leaving an empty body. The JavaScript file is linked and empty.
 
-The initial folder structure has been created.
+The next checkpoint is to review, commit, and push the foundation
+with Eli using the VS Code terminal. Confirm each Git step before
+recording it as complete.
 
-The forest green visual design has been selected.
-
-No website code has been implemented yet.
-
-The next priority is to save the approved design reference,
-establish version control, and begin building the HTML
-foundation.
+Begin Phase 3 with semantic header and navigation markup. Pair
+`images/logos/eg.svg` with the HTML name, then use the shared
+container and Flexbox to align the brand, navigation links, and
+email action. Verify the layout against the approved mockup.
 
 ## Learning Preferences
 
