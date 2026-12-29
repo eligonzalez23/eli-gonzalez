@@ -87,6 +87,7 @@ body {
   line-height: 1.2;
   text-decoration: none;
   transition: background 0.2s ease;
+  border-radius: 0.25rem;
 }
 
 .button-primary {
@@ -215,4 +216,59 @@ body {
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.035em;
+}
+
+/* Selected Work */
+
+.work {
+  padding-block: 3rem 6rem;
+}
+
+.work-container {
+  display: grid;
+  grid-template-columns: 23fr 77fr;
+  align-items: start;
+  gap: 2rem;
+}
+
+.work-info {
+  border-top: 1px solid var(--color-text);
+  padding-top: 1.75rem;
+}
+
+.work-heading {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+
+.work-counter {
+  margin-top: 1.25rem;
+  font-size: 1.5rem;
+  letter-spacing: -0.04em;
+}
+
+.project-title {
+  margin-top: 3rem;
+  font-size: clamp(2.5rem, 4.5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+.project-details {
+  margin-top: 1.25rem;
+  font-size: 1.125rem;
+  letter-spacing: -0.03em;
+}
+
+.project-preview {
+  overflow: hidden;
+  aspect-ratio: 2880 / 1426;
+  border-radius: 0.5rem;
+}
+
+.project-preview img {
+  width: 100%;
 }
