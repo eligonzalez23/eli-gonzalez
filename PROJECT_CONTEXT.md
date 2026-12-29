@@ -422,9 +422,14 @@ BrewAtlas is an independent personal software project.
 ### Phase 3 — Homepage
 
 - [x] Finalize EG monogram and icon assets
-- [ ] Pair the monogram with the HTML wordmark in the navigation
-- [ ] Build navigation
-- [ ] Build hero section
+- [x] Pair the monogram with the HTML wordmark in the navigation
+- [x] Build desktop navigation with hover and keyboard focus styles
+- [x] Add the hero heading, introduction, and Start a project link
+- [x] Style the responsive headline, green period, and section padding
+- [x] Define reusable button styles and primary colors
+- [ ] Add and test the primary button hover and keyboard focus styles
+- [ ] Arrange the hero in two columns on desktop and style the introduction
+- [ ] Add the hero divider and compare the layout with the mockup
 - [ ] Create project showcase
 - [ ] Implement project switching
 - [ ] Build services section
@@ -456,19 +461,28 @@ BrewAtlas is an independent personal software project.
 
 ## Current Development Status
 
-Phase 2 is complete. Live Server served the HTML, CSS, JavaScript,
-and browser favicons successfully. Chrome DevTools confirmed that
-Geist rendered on the temporary heading. The test content has been
-removed, leaving an empty body. The JavaScript file is linked and empty.
+Phase 3 is in progress. The Phase 2 foundation was pushed to
+`main` in commit `867690e`. The desktop header and hero work is
+local. JavaScript is linked and still empty.
 
-The next checkpoint is to review, commit, and push the foundation
-with Eli using the VS Code terminal. Confirm each Git step before
-recording it as complete.
+The desktop header uses Grid to center the navigation between the
+brand and email link. Flexbox aligns the content within each group.
+`hello@eligonzalez.dev` is a placeholder. The Work, Services, About,
+and Contact targets still need their corresponding sections.
 
-Begin Phase 3 with semantic header and navigation markup. Pair
-`images/logos/eg.svg` with the HTML name, then use the shared
-container and Flexbox to align the brand, navigation links, and
-email action. Verify the layout against the approved mockup.
+The hero has a two-line heading with a forest green period, a
+Nashville introduction, and a “Start a project” link to `#contact`.
+The heading uses Geist 800 with `-0.055em` letter spacing. The
+introduction and link still sit below the heading.
+
+### Resume at Step 26.4 — Button interactions
+
+In `css/styles.css`, the `.button` and `.button-primary` rules are
+complete through Step 26.3. The background transition is in place.
+Guide Eli through adding `--color-accent-hover` to `:root`, followed
+by `.button-primary:hover` and `.button:focus-visible` in the Buttons
+section. Test with the mouse and Tab key before moving on to the
+two-column hero layout, introduction styling, and divider.
 
 ## Learning Preferences
 
